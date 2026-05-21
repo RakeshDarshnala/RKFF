@@ -1,0 +1,6 @@
+{
+  "scope": "x_illts_som_dev_po",
+  "scopeId": "329466243b89cf10c902e2ae53e45adc",
+  "name": "SOM Dev POC",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
